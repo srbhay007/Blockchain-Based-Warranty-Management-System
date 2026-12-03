@@ -1,0 +1,171 @@
+[
+    {
+        "index": 0,
+        "timestamp": "2026-10-04T23:20:41.850432",
+        "data": {
+            "type": "GENESIS",
+            "message": "Warranty Blockchain Genesis Block"
+        },
+        "previous_hash": "0",
+        "hash": "0ec5ec907b598a753dc9b701e8fe4b1c6cb166308083c9b79f1b077c5d564980"
+    },
+    {
+        "index": 1,
+        "timestamp": "2026-10-04T23:22:17.971572",
+        "data": {
+            "type": "PRODUCT_REGISTERED",
+            "product_id": "P101",
+            "product_name": "Laptop Lenovo LOQ",
+            "manufacturer": "AB Services",
+            "purchase_date": "2026-10-04",
+            "customer": "Sumit Tambe",
+            "owner_phone": "9988776655",
+            "warranty_months": 12,
+            "warranty_start": "2026-10-04",
+            "warranty_end": "2027-09-29",
+            "status": "ACTIVE",
+            "warranty_activated": 0
+        },
+        "previous_hash": "0ec5ec907b598a753dc9b701e8fe4b1c6cb166308083c9b79f1b077c5d564980",
+        "hash": "dd57ffa8b446f9a23d075975fde917f1d6fe7bc4cbf96334ba3f75f55fe68149"
+    },
+    {
+        "index": 2,
+        "timestamp": "2026-10-05T12:10:38.632315",
+        "data": {
+            "type": "WARRANTY_ACTIVATED",
+            "product_id": "P101",
+            "customer": "Sumit Tambe",
+            "phone": "9988776655",
+            "seller": "System Admin"
+        },
+        "previous_hash": "dd57ffa8b446f9a23d075975fde917f1d6fe7bc4cbf96334ba3f75f55fe68149",
+        "hash": "f788f3af2795ff25b7b40ca37536686552c1e9a1fee10e320d8eb6f8b55c1645"
+    },
+    {
+        "index": 3,
+        "timestamp": "2026-10-05T12:25:32.868944",
+        "data": {
+            "type": "PRODUCT_REGISTERED",
+            "product_id": "P102",
+            "product_name": "Moto G85",
+            "manufacturer": "AC Mobiles",
+            "purchase_date": "2026-10-05",
+            "customer": "Sumit Tambe",
+            "owner_phone": "9988776655",
+            "warranty_months": 6,
+            "warranty_start": "2026-10-05",
+            "warranty_end": "2027-04-03",
+            "status": "ACTIVE",
+            "warranty_activated": 0
+        },
+        "previous_hash": "f788f3af2795ff25b7b40ca37536686552c1e9a1fee10e320d8eb6f8b55c1645",
+        "hash": "af9976feeb7e31d97ef5199180ae324fc05598a0287c51ba5c8dee89ddcd32bc"
+    },
+    {
+        "index": 4,
+        "timestamp": "2026-10-05T12:27:10.601338",
+        "data": {
+            "type": "PRODUCT_REGISTERED",
+            "product_id": "P103",
+            "product_name": "Smart TV",
+            "manufacturer": "AD Services",
+            "purchase_date": "2026-10-05",
+            "customer": "Sumit Tambe",
+            "owner_phone": "9988776655",
+            "warranty_months": 24,
+            "warranty_start": "2026-10-05",
+            "warranty_end": "2028-09-24",
+            "status": "ACTIVE",
+            "warranty_activated": 0
+        },
+        "previous_hash": "af9976feeb7e31d97ef5199180ae324fc05598a0287c51ba5c8dee89ddcd32bc",
+        "hash": "0d15fece1bd239f2e6b6e90ff80ade18fe6ecf767a841c9bea663cfeb7e8b9b8"
+    },
+    {
+        "index": 5,
+        "timestamp": "2026-10-05T12:28:49.140273",
+        "data": {
+            "type": "PRODUCT_REGISTERED",
+            "product_id": "P104",
+            "product_name": "Motot F50 Fusion",
+            "manufacturer": "BB Mobiles",
+            "purchase_date": "2026-10-05",
+            "customer": "Saurabh Yadav",
+            "owner_phone": "8877665544",
+            "warranty_months": 6,
+            "warranty_start": "2026-10-05",
+            "warranty_end": "2027-04-03",
+            "status": "ACTIVE",
+            "warranty_activated": 0
+        },
+        "previous_hash": "0d15fece1bd239f2e6b6e90ff80ade18fe6ecf767a841c9bea663cfeb7e8b9b8",
+        "hash": "481ffd96628bca5f456b389ffd9d528b6803765a1f3924f14d140f663b02e549"
+    },
+    {
+        "index": 6,
+        "timestamp": "2026-10-05T12:30:00.078265",
+        "data": {
+            "type": "PRODUCT_REGISTERED",
+            "product_id": "P105",
+            "product_name": "Samsung AC",
+            "manufacturer": "SK Electrical",
+            "purchase_date": "2026-10-05",
+            "customer": "Saurabh Yadav",
+            "owner_phone": "8877665544",
+            "warranty_months": 12,
+            "warranty_start": "2026-10-05",
+            "warranty_end": "2027-09-30",
+            "status": "ACTIVE",
+            "warranty_activated": 0
+        },
+        "previous_hash": "481ffd96628bca5f456b389ffd9d528b6803765a1f3924f14d140f663b02e549",
+        "hash": "8ac72f0e27f6a336bf55ccaba37666439f1f95028f5e3fe757d0f1488330db2c"
+    },
+    {
+        "index": 7,
+        "timestamp": "2026-10-05T12:32:04.861097",
+        "data": {
+            "type": "PRODUCT_REGISTERED",
+            "product_id": "P106",
+            "product_name": "LG Washing Machine",
+            "manufacturer": "SK Electrical",
+            "purchase_date": "2026-10-05",
+            "customer": "Saurabh Yadav",
+            "owner_phone": "8877665544",
+            "warranty_months": 6,
+            "warranty_start": "2026-10-05",
+            "warranty_end": "2027-04-03",
+            "status": "ACTIVE",
+            "warranty_activated": 0
+        },
+        "previous_hash": "8ac72f0e27f6a336bf55ccaba37666439f1f95028f5e3fe757d0f1488330db2c",
+        "hash": "f7f14f745ce0c6fbc4240d45b233480d0c5fd4550661abf80855f6c7f8866855"
+    },
+    {
+        "index": 8,
+        "timestamp": "2026-10-05T12:36:25.675802",
+        "data": {
+            "type": "WARRANTY_ACTIVATED",
+            "product_id": "P104",
+            "customer": "Saurabh Yadav",
+            "phone": "8877665544",
+            "seller": "System Admin"
+        },
+        "previous_hash": "f7f14f745ce0c6fbc4240d45b233480d0c5fd4550661abf80855f6c7f8866855",
+        "hash": "7e4affeb5ea574a849fcd1799e88980d6b573945605046a57d15e9b4ed051cb7"
+    },
+    {
+        "index": 9,
+        "timestamp": "2026-10-15T11:44:45.215340",
+        "data": {
+            "type": "WARRANTY_ACTIVATED",
+            "product_id": "P102",
+            "customer": "sumit",
+            "phone": "998877665544",
+            "seller": "System Admin"
+        },
+        "previous_hash": "7e4affeb5ea574a849fcd1799e88980d6b573945605046a57d15e9b4ed051cb7",
+        "hash": "5de64341670c2f49e21039207753b055f5725ddb08f21ae4d86cd3b451282876"
+    }
+]
